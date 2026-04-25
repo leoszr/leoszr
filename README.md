@@ -1,4 +1,3 @@
-```md
    <h1 align="center">
      👋 Olá, mundo! Eu sou Leonardo!
    </h1>
@@ -131,4 +130,3 @@
    <p align="center">
      💡 "Código bom resolve problema real, com clareza, estrutura e propósito."
    </p>
- ```
