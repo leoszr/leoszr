@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "entries": {
+    "topology/peer-seq": {
+      "key": "topology/peer-seq",
+      "value": {
+        "format": 1,
+        "next": 1
+      },
+      "version": 1,
+      "updatedAt": 1788997114968,
+      "updatedBy": {
+        "id": "session:01a08888-bab2-73a5-8123-77e3c64c91b7",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a08888-bab2-73a5-8123-77e3c64c91b7"
+      }
+    }
+  },
+  "versions": {
+    "topology/peer-seq": 1,
+    "topology/hosts/f5be0cbd8b045f8e9fdd20099e7d28d2f294a7a42d271b3c057f1131e6624c37": 157,
+    "sessions/01a08888-bab2-73a5-8123-77e3c64c91b7": 156,
+    "topology/participants/f5be0cbd8b045f8e9fdd20099e7d28d2f294a7a42d271b3c057f1131e6624c37": 157
+  },
+  "tombstoneOrder": [
+    "sessions/01a08888-bab2-73a5-8123-77e3c64c91b7",
+    "topology/participants/f5be0cbd8b045f8e9fdd20099e7d28d2f294a7a42d271b3c057f1131e6624c37",
+    "topology/hosts/f5be0cbd8b045f8e9fdd20099e7d28d2f294a7a42d271b3c057f1131e6624c37"
+  ]
+}

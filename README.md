@@ -1,132 +1,65 @@
-   <h1 align="center">
-     👋 Olá, mundo! Eu sou Leonardo!
-   </h1>
+<div align="center">
 
-   <p align="center">
-     <img
- src="https://readme-typing-svg.herokuapp.com/?color=00ADB5&size=24&center=true&vCenter=true&width=700&lines=Engenharia+de+Software;Backend+Developer;Explorando+Programa%C3%A7%C3%A3o+Ag
- %C3%AAnica;Aprendendo+Rust+e+Arquitetura+de+Software;IA+aplicada+a+produtos+e+times" />
-   </p>
+# Olá, eu sou Leonardo Souza Rodrigues
 
-   <p align="center">
-     💻 Estudante de Engenharia de Software • Backend Developer • Salvador - BA
-   </p>
+**Desenvolvedor de software e estudante de Engenharia de Software em Salvador, BA.**
 
-   <p align="center">
-     <a href="mailto:leo.srodrigues01@gmail.com">
-       <img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-     </a>
-     <a href="https://www.linkedin.com/in/leonardosrodrigues01">
-       <img src="https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-     </a>
-   </p>
+Construo aplicações mobile, web e ferramentas para desenvolvimento com agentes de IA.
 
-   ---
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardosrodrigues01)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:leo.srodrigues01@gmail.com)
 
-   ## 🚀 Sobre mim
+</div>
 
-   - 🎓 Estudante de **Engenharia de Software**
-   - ⚙️ Foco em **backend, arquitetura de software e sistemas práticos**
-   - 🤖 Estudo e experimento **programação agêntica**, automação com IA e agentes para desenvolvimento
-   - 🦀 Atualmente aprendendo **Rust**
-   - 🏗️ Aprofundando conhecimentos em **arquitetura de software**
-   - 🎯 Interesse em pesquisa e evolução acadêmica
+## Sobre mim
 
-   ---
+- Desenvolvimento de produtos com **TypeScript, React Native, Expo, Java e Spring Boot**.
+- Experiência prática com **PostgreSQL, Supabase, APIs REST, OpenAPI e autenticação**.
+- Uso de **agentes de IA** para pesquisa, planejamento, implementação e validação de software.
+- Interesse em arquitetura de software, automação de processos e desenvolvimento agêntico de software.
 
-   ## 🧠 Atualmente explorando
+## Projetos atuais
 
-   - **Programação agêntica** e orquestração de agentes
-   - **Arquitetura de software** e organização de sistemas escaláveis
-   - **Rust** para construção de ferramentas e CLIs
-   - **IA aplicada** a fluxo de trabalho, produtos e times
-   - **Backend com Java + Spring Boot + PostgreSQL**
+### [Memsy](https://github.com/leoszr/memsy-app)
 
-   ---
+Aplicativo mobile de flashcards para aprendizagem de idiomas. É um monorepo com **Expo**, **React Native**, **Supabase**, **PostgreSQL**, Edge Functions em **Deno** e contrato **OpenAPI** versionado. O backend é autoritativo e possui testes de contrato com HTTP e banco reais.
 
-   ## 🛠️ Stack
+### [Finance App](https://github.com/leoszr/finance-app)
 
-   <p align="center">
-     <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,js,ts,react,nextjs,rust,git,linux" />
-   </p>
+Aplicativo mobile de finanças pessoais, construído com **Expo**, **React Native** e **SQLite**. Inclui contas, categorias, orçamento, relatórios mensais, exportação em PDF, backup local e bloqueio do app.
 
-   ---
+### [Omarchy Pomo](https://github.com/leoszr/omarchy-pomo)
 
-   ## 📌 Projetos em destaque
+Pomodoro em **Rust** integrado ao Omarchy/Hyprland. Reúne daemon, CLI, TUI, IPC por Unix Socket, histórico persistente, notificações e integração com Waybar.
 
-   ### 🤖 Programação agêntica e automação
-   - **[pi-plan-mode](https://github.com/leoszr/pi-plan-mode)**
-     Extensão local para o Pi que adiciona um comando `/plan` com uso de agente `planner`, focado em planejamento sem execução automática.
+### SafeMind
 
-   - **[shipyard](https://github.com/leoszr/shipyard)**
-     Framework em **Rust** para desenvolvimento determinístico, baseado em máquina de estados finitos e no **Ralph Loop**.
+Aplicativo **Expo/React Native** para diário emocional e acompanhamento terapêutico. Trabalhei na integração com API real, autenticação, controle de acesso por papéis, privacidade, acessibilidade e fluxos de paciente, terapeuta e administrador. A ferramenta pública de decisões visuais está no [SafeMind Design System](https://github.com/leoszr/safemind-design-system).
 
-   ### 💼 Backend e sistemas
-   - **Sistema de Gestão de Laboratórios / Reserva de Espaços**
-     Projeto focado em reservas, aprovação de solicitações, auditoria e prevenção de conflitos usando **Java + PostgreSQL**.
+## Experiência prática
 
-   - **TCC prático — Gerenciador de Agendamento**
-     API com **Spring Boot**, **JPA**, **Spring Security** e **PostgreSQL**.
+- Desenvolvimento ponta a ponta de aplicações mobile, do domínio à persistência e à interface.
+- Modelagem de APIs tipadas e compatíveis entre versões com OpenAPI.
+- Segurança de sessão, refresh de tokens e autorização baseada em papéis.
+- Qualidade com testes unitários, integração, contrato, lint e type checking.
+- Persistência confiável e tratamento de falhas em ferramentas de sistema escritas em Rust.
+- Colaboração acadêmica em backend Java para gestão e reserva de espaços, com prevenção de conflitos e auditoria.
+- Contribuições em projetos colaborativos, incluindo [my-bookmarks-site](https://github.com/muginito/my-bookmarks-site) e projetos da [UCSal](https://github.com/ucsal).
 
-   ### 🌐 Web e produtos
-   - **finance-app**
-     Aplicação com **Next.js**, **Supabase**, **React Query**, formulários e visualização de dados.
+## Tecnologias
 
-   - **my-bookmarks-site**
-     App para gerenciamento de bookmarks com **React**, **Vite**, **Tailwind**, animações e busca fuzzy.
+<div align="center">
 
-   ### 🧪 Experimentação e utilitários
-   - **img-to-ascii**
-     Conversor CLI em **Python** para transformar imagens em arte ASCII.
+[![Tecnologias](https://skillicons.dev/icons?i=ts,js,react,java,spring,rust,python,postgres,supabase,git,linux,docker)](https://skillicons.dev)
 
-   ---
+</div>
 
-   ## 📚 Áreas de estudo
+## Em evolução
 
-   - Arquitetura de Software
-   - Clean Architecture / Onion Architecture
-   - Backend com Spring Boot
-   - Sistemas distribuídos e organização de serviços
-   - Estruturas de Dados e algoritmos
-   - Programação agêntica e uso de LLMs em fluxos reais
-   - Rust para ferramentas e sistemas
+Atualmente aprofundo **arquitetura de software**, **Rust**, desenvolvimento mobile e programação agêntica aplicada a fluxos reais de engenharia.
 
-   ---
+<div align="center">
 
-   ## 📊 Estatísticas
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=leoszr&show_icons=true&theme=transparent&hide_border=true&locale=pt-br)
 
-   <p align="center">
-     <img height="170em" src="https://github-readme-stats.vercel.app/api?username=leoszr&show_icons=true&theme=tokyonight&hide_border=true"/>
-     <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoszr&layout=compact&theme=tokyonight&hide_border=true"/>
-   </p>
-
-   ---
-
-   ## 🔥 Consistência
-
-   <p align="center">
-     <img src="https://streak-stats.demolab.com?user=leoszr&theme=tokyonight&hide_border=true"/>
-   </p>
-
-   ---
-
-   ## 📈 Gráfico de contribuições
-
-   <p align="center">
-     <img src="https://github-readme-activity-graph.vercel.app/graph?username=leoszr&theme=tokyo-night&hide_border=true"/>
-   </p>
-
-   ---
-
-   ## 🚀 Próximos passos
-
-   - 📌 Publicar mais projetos open source
-   - 📌 Evoluir experimentos com programação agêntica
-   - 📌 Avançar em Rust e arquitetura de software
-   - 📌 Conectar pesquisa, backend e IA aplicada em projetos mais robustos
-
-   ---
-
-   <p align="center">
-     💡 "Código bom resolve problema real, com clareza, estrutura e propósito."
-   </p>
+</div>
